@@ -1,7 +1,10 @@
 ﻿using System.ComponentModel;
+using System.Reflection.Metadata;
 using System.Runtime.Intrinsics.X86;
+using System.Security.Cryptography;
 using System.Xml.Linq;
 using static System.Formats.Asn1.AsnWriter;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace ForthAssignment
 {
@@ -132,7 +135,7 @@ namespace ForthAssignment
             //     Reads grades from the user into a [3, 4] array.
             //     Prints each student's average grade.
             //     Prints the overall class average.
-            
+
             //int[,] studentGrades = new int[3,4];
 
             //double totalSumClass = 0;
@@ -149,7 +152,7 @@ namespace ForthAssignment
             //            Console.WriteLine("Invalid Grade. Please enter an integer between 0 and 100.");
             //            return;
             //        }
-                    
+
             //        totalSumClass = studentGrades[row, col];
 
             //    }
@@ -177,6 +180,83 @@ namespace ForthAssignment
 
 
             #endregion
+
+            #region Question3
+
+
+            #region Part 3: Functions (Methods)
+
+            #region Q1 : Basic Calculator Functions
+
+            //Part 3: Functions(Methods)
+            //Q1: Basic Calculator Functions
+            //Write four static methods: Add, Subtract, Multiply, Divide.
+            //Each takes two double parameters and returns a double result.
+            //In Main, ask the user for two numbers and an operation(+, -, *, /), then call the appropriate method and display the result.
+            //Handle division by zero gracefully.
+
+
+            //Console.Write("Please Enter First number = ");
+            //bool isValidNum1 = int.TryParse(Console.ReadLine(), out int num1);
+
+            //Console.Write("Please Enter second number = ");
+            //bool isValidNum2 = int.TryParse(Console.ReadLine(), out int num2);
+
+            //Console.Write("Enter your Operation (+, -, *, /) : ");
+            //char @operator = char.Parse(Console.ReadLine());
+
+
+            //switch (@operator)
+            //{
+            //    case '+':
+            //        Console.WriteLine($"the result of addition {num1} + {num2} = {CalculatorFunctions.Add(num1, num2)}");
+            //        break;
+            //    case '-':
+            //        Console.WriteLine($"the result of Subtract {num1} - {num2} = {CalculatorFunctions.Subtract(num1, num2)}");
+            //        break;
+            //        case '*':
+            //        Console.WriteLine($"the result of Multiply {num1} * {num2} = {CalculatorFunctions.Multiply(num1, num2)}");
+            //        break;
+            //        case '/':
+            //        try
+            //        {
+            //            Console.WriteLine($"the result of Divide {num1} / {num2} = {CalculatorFunctions.Divide(num1, num2)}");
+            //        }
+            //        catch(Exception ex)
+            //        {
+            //            Console.WriteLine(ex.Message);
+            //        }
+
+            //        break;
+
+            //        default:
+            //        Console.WriteLine("Invalid Operator!");
+            //        break;
+            //}
+
+
+
+            #endregion
+
+            #region Q2 : Circle Calculator with out
+
+            //Write a method CalculateCircle that takes a double radius as input and returns
+            //both the area and circumference using out parameters.
+            //Call the method from Main, then print both results.
+
+            //Console.Write("Enter the radius of circle = ");
+            //bool isValidRadius = double.TryParse(Console.ReadLine(), out double radius);
+
+            //double area, circumference;
+
+            //CalculateCircle.CalculateCircle01(radius, out area, out circumference);
+            //Console.WriteLine($"The Area Of Circle = {area}");
+            //Console.WriteLine($"The Circumference Of Circle = {circumference}");
+
+            #endregion
+            #endregion
+            #endregion
+
 
 
         }
