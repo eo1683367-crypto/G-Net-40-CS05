@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel;
+using System.Diagnostics;
 using System.Reflection.Metadata;
 using System.Runtime.Intrinsics.X86;
 using System.Security.Cryptography;
@@ -258,7 +259,57 @@ namespace ForthAssignment
             #endregion
 
 
+            #region Question4
 
+            #region Build a mini Student Grade Manager that combines all three topics.
+
+            //Requirements:
+            //Enum: Create a Grade enum with values: A, B, C, D, F.
+            //Array: Use an int[] array to store scores for 5 students.
+            //Functions: Write the following methods:
+            //a) Method To GetGrade returns the grade enum
+            //based on score(A >= 90, B >= 80, C >= 70, D >= 60, F< 60).
+            //b) Method To CalculateAverage returns the average of all scores.
+            //c) Method To GetMinMax finds the min and max scores using out.
+            //The program should:
+            //Read 5 student scores from the user.
+            //Print each student's score and corresponding letter grade.
+            //Print the class average, minimum, and maximum scores.
+
+
+            //int[] scores = new int[5];
+            //for(int i = 0; i < scores.Length; i++)
+            //{
+            //    Console.Write($"Enter Score For Student {i + 1}: ");
+            //    bool isValidScore = int.TryParse(Console.ReadLine(), out int score);
+
+            //    if (!isValidScore || score < 0 || score > 100)
+            //    {
+            //        Console.WriteLine("Invalid Score!");
+            //        return;
+            //    }
+            //    scores[i] = score;
+            //}
+            //Console.WriteLine("\n");
+            //Console.WriteLine("--- Report ---");
+
+            //StudentGradeCalculator.GetGrade(scores);
+            //Console.WriteLine();
+
+            //Console.WriteLine($"Average : {StudentGradeCalculator.CalculateAverage(scores)}");
+
+            //int min, max;
+            //StudentGradeCalculator.GetMinMax(scores, out min, out max);
+            //Console.WriteLine($"Highest Score : {max}");
+            //Console.WriteLine($"Lowest Score : {min}");
+
+
+
+
+
+
+            #endregion
+            #endregion
         }
     }
 }
